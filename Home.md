@@ -1,4 +1,3 @@
-Welcome to the chainer wiki!
 
 ## EOS API
 
@@ -10,7 +9,8 @@ Welcome to the chainer wiki!
 
 ## Explorer
 * [EOSPark | EOS Block Explorer, Account, Contracts, Producers | EOSPark](https://eospark.com/)
-* 
+* [Jungle2.0 - EOS Test Network Monitor (CryptoLions.io)](https://api.monitor.jungletestnet.io/#home)
+* [EOS-Jungle-Testnet/Node-Installation](https://github.com/EOS-Jungle-Testnet/Node-Installation)
 
 ## Refer
 
